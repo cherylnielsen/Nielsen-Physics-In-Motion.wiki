@@ -1,4 +1,3 @@
-### Welcome to the Physics in Motion Wiki Pages!
 ### Physics in Motion
 ### An Interactive Web Tutorial Experience for Undergraduate Physics and Engineering
 
