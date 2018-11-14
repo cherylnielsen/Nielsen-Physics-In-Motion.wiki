@@ -1,5 +1,5 @@
 ### Physics in Motion
-### An Interactive Web Tutorial Experience for Undergraduate Physics and Engineering
+### An interactive 3D Tutorial Lab experience for undergraduate students in Physics and Engineering.
 
 MS Computer Science Graduate Project
 
